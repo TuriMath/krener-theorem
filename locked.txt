@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+9ff8c9b39d0eaf567dd2c74252b412c3084bd74761f14517fda55aa406198e4e  Theorems/KrenerTheorem/A.lean
+d120b7418c896641da2f77ddbd96ab243b431b7d07130f150c25b001f8a76f37  Theorems/KrenerTheorem/B.lean
+380891d00f2033fca9d6c5be0763d214dc1aa5bde4f3978e10a32839b4c36cff  Theorems/KrenerTheorem/Equiv.lean
